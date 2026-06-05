@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+sync/.env
+
+# Next.js
+web/.next/
+web/out/
+
+# Supabase
+supabase/.branches/
+supabase/.temp/
+
+# Env
+.env
+.env.local
+.env*.local
+web/.env.local
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# Dunasoft paths (never commit live DBF)
+*.dbf
+*.cdx
+*.fpt
