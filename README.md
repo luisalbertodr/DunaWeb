@@ -67,7 +67,7 @@ python duna_sync.py
 
 ```powershell
 cd web
-copy .env.local.example .env.local
+copy env.local.example .env.local
 npm install
 npm run dev
 ```
